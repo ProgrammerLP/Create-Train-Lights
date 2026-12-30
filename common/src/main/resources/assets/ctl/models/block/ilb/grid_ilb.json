@@ -1,6 +1,7 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
+		"particle": "ctl:block/grid_ilb/texture_grid_ilb_0",
 		"4": "ctl:block/grid_ilb/texture_grid_ilb_0",
 		"5": "ctl:block/grid_ilb/texture_grid_ilb_1"
 	},
