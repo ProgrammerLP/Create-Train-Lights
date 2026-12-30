@@ -4,7 +4,7 @@
 		"4": "ctl:block/grid_ilb/texture_grid_ilb_0",
 		"5": "ctl:block/grid_ilb/texture_grid_ilb_1",
 		"8": "ctl:block/grid_ilb/texture_grid_ilb_4",
-		"particle": "7f411e3a/texture_grid_ilb_0"
+		"particle": "ctl:block/grid_ilb/texture_grid_ilb_0"
 	},
 	"elements": [
 		{
